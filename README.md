@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A3093,100:A044FF&height=180&section=header&text=Rathika%20Priyanka%20S%20A&fontSize=42&fontColor=ffffff&fontAlignY=40&animation=fadeIn" width="100%" />
+  <img src="banner.gif" width="100%" alt="Rathika Priyanka S A  - Financial and  Data Analytics" />
 </p>
 
 <p align="center">
