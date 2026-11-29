@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.gif" width="100%" alt="Rathika Priyanka S A  - Financial and  Data Analytics" />
+  <img src="banner-fintech.gif" width="100%" alt="Rathika Priyanka S A - Finance, Fintech, Financial Analytics, Data Analytics and Blockchain" />
 </p>
 
 <p align="center">
